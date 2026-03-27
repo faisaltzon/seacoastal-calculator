@@ -31,14 +31,11 @@
   body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); font-size: 13px; line-height: 1.5; }
   .page { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
 
-  /* Header */
   .header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid var(--accent); }
   .header-left h1 { font-size: 20px; font-weight: 700; color: var(--accent); letter-spacing: -0.3px; }
   .header-left p { font-size: 12px; color: var(--muted); margin-top: 2px; }
-  .header-right { text-align: right; }
   .header-right .logo { font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; }
 
-  /* Address bar */
   .addr-bar { display: flex; gap: 8px; margin-bottom: 20px; }
   .addr-bar input { flex: 1; padding: 10px 14px; border: 1px solid var(--border2); border-radius: 6px; font-size: 14px; font-family: inherit; background: var(--surface); color: var(--text); }
   .addr-bar input:focus { outline: none; border-color: var(--accent2); box-shadow: 0 0 0 3px rgba(45,90,61,0.08); }
@@ -47,22 +44,20 @@
   .addr-bar button:disabled { opacity: 0.55; cursor: default; }
   .status-bar { font-size: 12px; color: var(--muted); margin-bottom: 20px; min-height: 16px; }
 
-  /* Layout grid */
   .main-grid { display: grid; grid-template-columns: 1fr 320px; gap: 16px; }
   .left-col { display: flex; flex-direction: column; gap: 14px; }
   .right-col { display: flex; flex-direction: column; gap: 14px; }
 
-  /* Cards */
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
   .card-header { background: var(--accent); color: #fff; padding: 8px 14px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; justify-content: space-between; }
   .card-header span { opacity: 0.7; font-weight: 400; font-size: 10px; }
   .card-body { padding: 12px 14px; }
 
-  /* Field grid */
   .fg { display: grid; gap: 8px; }
   .fg2 { grid-template-columns: 1fr 1fr; }
   .fg3 { grid-template-columns: 1fr 1fr 1fr; }
   .fg4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+  .fg5 { grid-template-columns: 1fr 1fr 1fr 1fr 1fr; }
   .field { display: flex; flex-direction: column; gap: 3px; }
   .field label { font-size: 10px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
   .field input, .field select {
@@ -74,7 +69,6 @@
   .field input[readonly] { background: var(--bg); color: var(--muted); cursor: default; }
   .field input.computed { background: #f0ede5; color: var(--accent); font-weight: 600; }
 
-  /* Rehab level picker */
   .rehab-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
   .rl { border: 1.5px solid var(--border); border-radius: 6px; padding: 8px 6px; text-align: center; cursor: pointer; transition: all 0.12s; }
   .rl:hover { border-color: var(--accent2); background: var(--greenbg); }
@@ -83,7 +77,6 @@
   .rl .rpsf { font-size: 10px; margin-top: 2px; opacity: 0.75; }
   .rl.active .rpsf { opacity: 0.85; }
 
-  /* Repair toggles */
   .repair-list { display: flex; flex-direction: column; gap: 0; }
   .repair-row { display: grid; grid-template-columns: 1fr 90px 36px; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--border); }
   .repair-row:last-child { border-bottom: none; }
@@ -96,10 +89,8 @@
   .toggle-btn::after { content:''; position:absolute; top:2px; left:2px; width:12px; height:12px; border-radius:50%; background:#fff; transition:transform 0.15s; }
   .toggle-btn.on::after { transform: translateX(12px); }
 
-  /* ARV section */
   .arv-note { font-size: 11px; color: var(--amber); background: var(--amberbg); border: 1px solid #f0d090; border-radius: 4px; padding: 5px 10px; margin-top: 6px; display: none; }
 
-  /* Profit table */
   .profit-table { width: 100%; border-collapse: collapse; font-size: 12px; }
   .profit-table th { background: var(--surface2); font-weight: 600; font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--border); }
   .profit-table td { padding: 5px 10px; border-bottom: 1px solid var(--border); }
@@ -107,7 +98,6 @@
   .profit-table td.amount { text-align: right; font-weight: 500; }
   .profit-table tr.highlight td { background: var(--greenbg); color: var(--green); font-weight: 600; }
 
-  /* Buy price result */
   .result-card { background: var(--accent); border-radius: 8px; padding: 16px; color: #fff; }
   .result-card .rc-label { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
   .result-card .rc-value { font-size: 28px; font-weight: 700; margin: 4px 0; color: var(--gold2); letter-spacing: -0.5px; }
@@ -116,7 +106,6 @@
   .result-card .rc-row { display: flex; justify-content: space-between; font-size: 12px; padding: 3px 0; opacity: 0.85; }
   .result-card .rc-row.total { opacity: 1; font-weight: 600; font-size: 13px; }
 
-  /* Score / tier */
   .score-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .score-box { border-radius: 6px; padding: 10px 12px; text-align: center; }
   .score-box .sb-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px; }
@@ -124,29 +113,50 @@
   .score-box.green { background: var(--greenbg); color: var(--green); }
   .score-box.amber { background: var(--amberbg); color: var(--amber); }
   .score-box.red { background: var(--redbg); color: var(--red); }
+  .score-box.blue { background: var(--bluebg); color: var(--blue); }
 
-  /* Tier badge */
   .tier-row { margin-top: 8px; text-align: center; }
   .tier-badge { display: inline-block; padding: 4px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; }
   .tier-badge.t1 { background: var(--greenbg); color: var(--green); border: 1px solid #b0d8bc; }
   .tier-badge.t2 { background: var(--amberbg); color: var(--amber); border: 1px solid #f0d090; }
   .tier-badge.t3 { background: var(--redbg); color: var(--red); border: 1px solid #f0c0bb; }
 
-  /* Deal action */
   .deal-action { border-radius: 6px; padding: 10px 12px; font-size: 12px; font-weight: 500; margin-top: 8px; }
   .deal-action.g { background: var(--greenbg); color: var(--green); border: 1px solid #b0d8bc; }
   .deal-action.w { background: var(--amberbg); color: var(--amber); border: 1px solid #f0d090; }
   .deal-action.b { background: var(--redbg); color: var(--red); border: 1px solid #f0c0bb; }
 
-  /* Reference table */
+  /* 1% Rule card */
+  .onepct-strip { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+  .onepct-box { border-radius: 6px; padding: 8px 10px; text-align: center; }
+  .onepct-box .ob-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px; color: var(--muted); }
+  .onepct-box .ob-val { font-size: 16px; font-weight: 700; }
+  .flag-pill { display: inline-block; padding: 3px 12px; border-radius: 20px; font-size: 11px; font-weight: 600; margin-top: 6px; }
+  .flag-pill.pass  { background: var(--greenbg); color: var(--green); border: 1px solid #b0d8bc; }
+  .flag-pill.borderline { background: var(--amberbg); color: var(--amber); border: 1px solid #f0d090; }
+  .flag-pill.fail  { background: var(--redbg); color: var(--red); border: 1px solid #f0c0bb; }
+  .flag-pill.nodata { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+  .onepct-note { font-size: 11px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+  .onepct-gap { font-size: 11px; font-weight: 600; padding: 5px 10px; border-radius: 5px; margin-top: 8px; text-align: center; }
+  .onepct-gap.over  { background: var(--redbg); color: var(--red); }
+  .onepct-gap.under { background: var(--greenbg); color: var(--green); }
+
+  /* Negotiation ladder */
+  .ladder { display: flex; flex-direction: column; gap: 0; }
+  .lrow { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 12px; }
+  .lrow:last-child { border-bottom: none; }
+  .lrow .ll { color: var(--muted); }
+  .lrow .lv { font-weight: 600; color: var(--text); }
+  .lrow.walkaway .ll { color: var(--red); font-weight: 600; }
+  .lrow.walkaway .lv { color: var(--red); }
+  .lrow.anchor .lv { color: var(--accent); }
+
   .ref-table-wrap { overflow-x: auto; }
   .ref-table { width: 100%; border-collapse: collapse; font-size: 11px; }
   .ref-table th { background: var(--accent); color: #fff; padding: 5px 8px; font-weight: 600; font-size: 10px; text-align: center; }
   .ref-table td { padding: 4px 8px; border: 1px solid var(--border); text-align: center; }
   .ref-table tr:nth-child(even) td { background: var(--surface2); }
-  .ref-table .active-row td { background: var(--greenbg); color: var(--green); font-weight: 600; }
 
-  /* Breakdown */
   .breakdown { display: flex; flex-direction: column; gap: 0; }
   .brow { display: flex; justify-content: space-between; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--border); font-size: 12px; }
   .brow:last-child { border-bottom: none; }
@@ -161,7 +171,8 @@
   @media (max-width: 800px) {
     .main-grid { grid-template-columns: 1fr; }
     .rehab-grid { grid-template-columns: repeat(3, 1fr); }
-    .fg4 { grid-template-columns: 1fr 1fr; }
+    .fg4, .fg5 { grid-template-columns: 1fr 1fr; }
+    .onepct-strip { grid-template-columns: 1fr 1fr; }
   }
 </style>
 </head>
@@ -185,18 +196,18 @@
   <div class="status-bar" id="status">Enter an address above to auto-populate — or fill in the fields manually.</div>
 
   <div class="main-grid">
-    <!-- LEFT COLUMN -->
     <div class="left-col">
 
       <!-- Property Info -->
       <div class="card">
         <div class="card-header">Property Info <span>auto-populated · editable</span></div>
         <div class="card-body">
-          <div class="fg fg4">
+          <div class="fg fg5">
             <div class="field"><label>Sq Ft</label><input id="sqft" type="number" onchange="onSqftChange()" /></div>
             <div class="field"><label>Beds</label><input id="beds" type="number" /></div>
             <div class="field"><label>Baths</label><input id="baths" type="number" step="0.5" /></div>
             <div class="field"><label>Year Built</label><input id="yearbuilt" type="number" onchange="recalc()" /></div>
+            <div class="field"><label>Monthly Rent $</label><input id="monthly_rent" type="number" placeholder="if rental" onchange="recalc()" /></div>
           </div>
           <div class="fg fg4" style="margin-top:8px;">
             <div class="field"><label>Zip Code</label><input id="zip" type="text" onchange="onZipChange()" /></div>
@@ -285,7 +296,7 @@
         </div>
       </div>
 
-    </div><!-- end left col -->
+    </div>
 
     <!-- RIGHT COLUMN -->
     <div class="right-col">
@@ -300,7 +311,7 @@
               <option value="15pct">15% of ARV</option>
               <option value="90pct">90% of ARV cost</option>
               <option value="10pct">10% of ARV</option>
-              <option value="avg">Average of all</option>
+              <option value="avg" selected>Average of all</option>
               <option value="manual">Manual $</option>
             </select>
           </div>
@@ -326,14 +337,40 @@
         <div class="rc-row" id="rc_offerpct_row"><span>Offer / ARV</span><span id="rc_offerpct">—</span></div>
       </div>
 
-      <!-- Wholesale fee input -->
+      <!-- Wholesale Settings -->
       <div class="card">
         <div class="card-header">Wholesale Settings</div>
         <div class="card-body">
           <div class="fg fg2">
-            <div class="field"><label>Wholesale Fee $</label><input id="wfee" type="number" value="10000" onchange="recalc()" /></div>
+            <div class="field"><label>Wholesale Fee $</label><input id="wfee" type="number" value="15000" onchange="recalc()" /></div>
             <div class="field"><label>Your Offer $</label><input id="offer" type="number" onchange="recalc()" /></div>
           </div>
+        </div>
+      </div>
+
+      <!-- 1% Rule Check — NEW -->
+      <div class="card">
+        <div class="card-header">1% Rule — Rent Ratio Check <span>cash flow analysis</span></div>
+        <div class="card-body">
+          <div class="onepct-strip">
+            <div class="onepct-box" style="background: var(--surface2);">
+              <div class="ob-label">Monthly Rent</div>
+              <div class="ob-val" id="op_rent" style="color: var(--text);">—</div>
+            </div>
+            <div class="onepct-box" style="background: var(--surface2);">
+              <div class="ob-label">Rent Ratio</div>
+              <div class="ob-val" id="op_ratio" style="color: var(--text);">—</div>
+            </div>
+            <div class="onepct-box" style="background: var(--surface2);">
+              <div class="ob-label">1% Rule Max</div>
+              <div class="ob-val" id="op_max" style="color: var(--text);">—</div>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <span class="flag-pill nodata" id="op_flag">No rent data</span>
+          </div>
+          <div class="onepct-gap" id="op_gap" style="display:none;"></div>
+          <div class="onepct-note" id="op_note"></div>
         </div>
       </div>
 
@@ -346,7 +383,19 @@
             <div class="score-box" id="equity_box"><div class="sb-label">Investor Equity</div><div class="sb-val" id="equity_val">—</div></div>
           </div>
           <div class="tier-row"><div id="tier_badge"></div></div>
+          <!-- Deal Quality Flag — NEW -->
+          <div id="deal_quality_row" style="text-align:center; margin-top:8px; display:none;">
+            <span class="flag-pill" id="deal_quality_pill"></span>
+          </div>
           <div id="deal_action" style="display:none;" class="deal-action"></div>
+        </div>
+      </div>
+
+      <!-- Negotiation Ladder — NEW -->
+      <div class="card" id="ladder_card" style="display:none;">
+        <div class="card-header">Negotiation Ladder <span>from n8n</span></div>
+        <div class="card-body">
+          <div class="ladder" id="ladder_body"></div>
         </div>
       </div>
 
@@ -382,12 +431,11 @@
         </div>
       </div>
 
-    </div><!-- end right col -->
-  </div><!-- end main-grid -->
+    </div>
+  </div>
 </div>
 
 <script>
-// ── Houston zip data ──────────────────────────────────────
 const HZ = {
   '77002':{p:195,r:{lipstick:16,light:25,full:35,heavy:55,studs:80}},
   '77003':{p:175,r:{lipstick:15,light:23,full:33,heavy:52,studs:75}},
@@ -434,9 +482,7 @@ const HZ = {
 const DEFAULT_R = {lipstick:15,light:24,full:34,heavy:55,studs:78};
 const FLOOD_ZIPS = ['77002','77003','77011','77012','77013','77016','77020','77026','77028','77029','77033','77050','77051'];
 const REHAB_LABELS = {lipstick:'Lipstick',light:'Light Cosmetic',full:'Full Cosmetic',heavy:'Heavy Rehab',studs:'Down to Studs'};
-const REHAB_RANGES = {lipstick:'$12–18',light:'$20–28',full:'$28–38',heavy:'$42–60',studs:'$65–90'};
 
-// Houston reference table (ARV < $501k)
 const REF_TABLE = [
   {level:'Lipstick',psf:15,minProfit:25000},
   {level:'Light Cosmetic',psf:24,minProfit:35000},
@@ -445,7 +491,6 @@ const REF_TABLE = [
   {level:'Down to Studs',psf:72,minProfit:45000},
 ];
 
-// Major repairs — Houston defaults
 const MAJOR_REPAIRS_DEF = [
   {key:'roof',label:'Roof (Standard)',def:10000,on:false},
   {key:'hvac',label:'HVAC (replace)',def:6500,on:false},
@@ -474,7 +519,6 @@ let currentLevel = null;
 let majorRepairs = MAJOR_REPAIRS_DEF.map(r=>({...r}));
 let additionalRepairs = ADDITIONAL_REPAIRS_DEF.map(r=>({...r}));
 
-// ── Init ────────────────────────────────────────────────
 function init(){
   buildRepairList('major_repairs', majorRepairs);
   buildRepairList('additional_repairs', additionalRepairs);
@@ -500,9 +544,8 @@ function buildRepairList(containerId, repairs){
 function toggleRepair(key, containerId){
   const list = containerId==='major_repairs' ? majorRepairs : additionalRepairs;
   const item = list.find(r=>r.key===key);
-  if(item){ item.on = !item.on; }
-  const btn = document.getElementById('rt_'+key);
-  btn.classList.toggle('on', item.on);
+  if(item) item.on = !item.on;
+  document.getElementById('rt_'+key).classList.toggle('on', item.on);
   recalc();
 }
 
@@ -511,13 +554,11 @@ function buildRefTable(){
   tbody.innerHTML = '';
   REF_TABLE.forEach(row=>{
     const tr = document.createElement('tr');
-    tr.id = 'rref_'+row.level.replace(/\s/g,'_');
     tr.innerHTML = `<td>${row.level}</td><td>$${row.psf}/sqft</td><td>$${(row.minProfit/1000).toFixed(0)}k</td>`;
     tbody.appendChild(tr);
   });
 }
 
-// ── Zip / rehab helpers ─────────────────────────────────
 function getZipData(zip){ return HZ[zip] || {p:175, r:{...DEFAULT_R}}; }
 
 function onZipChange(){
@@ -560,7 +601,7 @@ function setRehab(level){
 function onRehabPSF(){
   const sqft = fval('sqft');
   const rpsf = fval('rehabppsf');
-  if(sqft && rpsf){ setf('rehab_sqft_cost', Math.round(sqft*rpsf)); }
+  if(sqft && rpsf) setf('rehab_sqft_cost', Math.round(sqft*rpsf));
   recalc();
 }
 
@@ -587,13 +628,98 @@ function resolveARV(){
   recalc();
 }
 
+// ── 1% Rule calculation ─────────────────────────────────
+function calcOnePct(offer){
+  const rent = fval('monthly_rent');
+  const opRent = document.getElementById('op_rent');
+  const opRatio = document.getElementById('op_ratio');
+  const opMax = document.getElementById('op_max');
+  const opFlag = document.getElementById('op_flag');
+  const opGap = document.getElementById('op_gap');
+  const opNote = document.getElementById('op_note');
+
+  if(!rent || rent <= 0){
+    opRent.textContent = '—';
+    opRatio.textContent = '—';
+    opMax.textContent = '—';
+    opFlag.textContent = 'No rent data';
+    opFlag.className = 'flag-pill nodata';
+    opGap.style.display = 'none';
+    opNote.textContent = 'Enter monthly rent in Property Info to run 1% rule check.';
+    return null;
+  }
+
+  const onePctMax = Math.round(rent / 0.01);
+  const ratio = offer > 0 ? ((rent / offer) * 100) : 0;
+
+  opRent.textContent = '$' + fmt(rent);
+  opRatio.textContent = ratio.toFixed(2) + '%';
+  opMax.textContent = '$' + fmt(onePctMax);
+
+  let flag, flagClass, note, gapText, gapClass;
+  if(ratio >= 1.0){
+    flag = 'Pass — Strong cash flow';
+    flagClass = 'flag-pill pass';
+    note = 'Rent covers 1%+ of offer price. This is a strong cash flow deal for a buy-and-hold investor.';
+  } else if(ratio >= 0.80){
+    flag = 'Borderline — Workable';
+    flagClass = 'flag-pill borderline';
+    note = 'Rent is between 0.8%–1% of offer. Workable for the right investor but cash flow will be tight. Consider lowering your offer.';
+  } else {
+    flag = 'Fail — Weak cash flow';
+    flagClass = 'flag-pill fail';
+    note = 'Rent is below 0.8% of offer price. A cash flow investor will struggle to justify this number. Offer needs to come down.';
+  }
+
+  opFlag.textContent = flag;
+  opFlag.className = flagClass;
+  opNote.textContent = note;
+
+  const gap = offer - onePctMax;
+  if(gap > 0){
+    gapText = 'Offer is $' + fmt(gap) + ' above 1% rule max — investor will see negative cash flow signal';
+    gapClass = 'onepct-gap over';
+  } else {
+    gapText = 'Offer is $' + fmt(Math.abs(gap)) + ' below 1% rule max — cash flow favorable';
+    gapClass = 'onepct-gap under';
+  }
+  opGap.textContent = gapText;
+  opGap.className = gapClass;
+  opGap.style.display = 'block';
+
+  return ratio;
+}
+
+// ── Deal quality flag ───────────────────────────────────
+function updateDealQuality(score, rentRatio){
+  const row = document.getElementById('deal_quality_row');
+  const pill = document.getElementById('deal_quality_pill');
+  let quality, cls;
+  if(score <= 0){
+    row.style.display = 'none'; return;
+  }
+  if(rentRatio !== null && rentRatio >= 1.0){
+    quality = 'Strong — Cash Flow + Equity'; cls = 'flag-pill pass';
+  } else if(score >= 8){
+    quality = 'Strong deal'; cls = 'flag-pill pass';
+  } else if(score >= 6 || (rentRatio !== null && rentRatio >= 0.80)){
+    quality = 'Workable deal'; cls = 'flag-pill borderline';
+  } else if(rentRatio !== null && rentRatio < 0.80){
+    quality = 'Tight — verify rent'; cls = 'flag-pill fail';
+  } else {
+    quality = 'Review numbers'; cls = 'flag-pill borderline';
+  }
+  pill.textContent = quality;
+  pill.className = cls;
+  row.style.display = 'block';
+}
+
 // ── Main recalc ─────────────────────────────────────────
 function recalc(){
   const arv = fval('arv');
   const sqft = fval('sqft');
   const rehabSqft = fval('rehab_sqft_cost');
 
-  // major repairs sum
   let majorSum = 0;
   majorRepairs.forEach(r=>{ if(r.on) majorSum += fval('rv_'+r.key); });
   additionalRepairs.forEach(r=>{ if(r.on) majorSum += fval('rv_'+r.key); });
@@ -609,7 +735,6 @@ function recalc(){
   const carrying = Math.round(arv * carryPct);
   const flood = fval('flood');
 
-  // Profit options
   const method = document.getElementById('profit_method').value;
   const p15 = Math.round(arv * 0.15);
   const p90 = Math.round((arv - totalRehab - closing - carrying - flood) * 0.10);
@@ -627,7 +752,6 @@ function recalc(){
   else if(method==='manual') flipProfit = pManual;
   setf('flip_profit', flipProfit);
 
-  // Profit table
   const tbody = document.getElementById('profit_tbody');
   const rows = [
     {label:'15% of ARV', val:p15, key:'15pct'},
@@ -644,25 +768,20 @@ function recalc(){
     tbody.appendChild(tr);
   });
 
-  // Buy price
   const buyPrice = Math.max(0, arv - totalRehab - closing - carrying - flipProfit - flood);
   const wfee = fval('wfee');
   const offer = Math.max(0, buyPrice - wfee);
 
-  // Set offer field if empty
   const offerEl = document.getElementById('offer');
   if(!offerEl.value && offer) offerEl.value = Math.round(offer);
   const userOffer = fval('offer') || offer;
 
-  // Result card
-  setf('flip_profit', flipProfit);
   document.getElementById('rc_buyprice').textContent = arv ? '$'+fmt(buyPrice) : '—';
   document.getElementById('rc_buypct').textContent = arv ? (buyPrice/arv*100).toFixed(1)+'% of ARV' : '—';
   document.getElementById('rc_wfee').textContent = wfee ? '−$'+fmt(wfee) : '$0';
   document.getElementById('rc_offer').textContent = arv ? '$'+fmt(offer) : '—';
   document.getElementById('rc_offerpct').textContent = arv ? (offer/arv*100).toFixed(1)+'%' : '—';
 
-  // Breakdown
   document.getElementById('bd_arv').textContent = arv?'$'+fmt(arv):'—';
   document.getElementById('bd_rehab_sqft').textContent = rehabSqft?'−$'+fmt(rehabSqft):'$0';
   document.getElementById('bd_major').textContent = majorSum?'−$'+fmt(majorSum):'$0';
@@ -674,10 +793,8 @@ function recalc(){
   document.getElementById('bd_wfee').textContent = wfee?'−$'+fmt(wfee):'$0';
   document.getElementById('bd_offer').textContent = arv?'$'+fmt(offer):'—';
 
-  // Deal score
   const investorEq = arv - userOffer - totalRehab - closing - carrying - flood;
   const score = calcScore(arv, userOffer, buyPrice, totalRehab, flood, investorEq);
-  const scorePct = arv>0?(userOffer/arv*100).toFixed(1)+'%':'—';
 
   const sb = document.getElementById('score_box');
   sb.className = 'score-box '+(score>=8?'green':score>=6?'amber':'red');
@@ -695,6 +812,12 @@ function recalc(){
   else if(score>=6){ da.textContent='Warm deal — move to Agent Nurture Tier 2. Follow up in 3–5 days.'; da.className='deal-action w'; da.style.display='block'; }
   else if(score>=2){ da.textContent='Tier 3 — add to 30-day nurture. Revisit if price adjusts.'; da.className='deal-action b'; da.style.display='block'; }
   else { da.style.display='none'; }
+
+  // 1% Rule
+  const rentRatio = calcOnePct(offer);
+
+  // Deal quality
+  updateDealQuality(score, rentRatio);
 }
 
 function getMinProfitFromTable(totalRehab, arv){
@@ -733,11 +856,9 @@ async function runLookup(){
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ address: addr })
     });
-
     if(!res.ok) throw new Error('Workflow returned status ' + res.status);
     const d = await res.json();
 
-    // Property details
     setf('beds', d.beds || '');
     setf('baths', d.baths || '');
     setf('sqft', d.sqft || '');
@@ -746,25 +867,18 @@ async function runLookup(){
     setf('zip', zip);
     if(zip) onZipChange();
 
-    // ARV — comps vs zestimate
     if(d.compsArv) setf('arv_comps', d.compsArv);
     if(d.agentEstimate) setf('arv_agent', d.agentEstimate);
     resolveARV();
 
-    // Rehab level from n8n
     const levelMap = {
-      'Lipstick':'lipstick',
-      'Light Cosmetic':'light',
-      'Full Cosmetic':'full',
-      'Heavy Rehab':'heavy',
-      'Down to Studs':'studs'
+      'Lipstick':'lipstick','Light Cosmetic':'light',
+      'Full Cosmetic':'full','Heavy Rehab':'heavy','Down to Studs':'studs'
     };
     const level = levelMap[d.rehabLevel] || 'full';
     setRehab(level);
     if(d.rehabPSF) setf('rehabppsf', d.rehabPSF);
-    if(d.rehabTotal) setf('rehab_sqft', d.rehabTotal);
 
-    // Flood
     if(d.floodRisk === 'High' || d.floodRisk === 'Coastal High'){
       document.getElementById('floodsel').value = '1';
       setf('flood', d.floodPenalty || 8000);
@@ -773,25 +887,40 @@ async function runLookup(){
       setf('flood', 0);
     }
 
-    // MAO & offer — pre-fill from n8n calc
-    if(d.mao) setf('mao_preview', d.mao);
+    // ── NEW: pull monthly rent from n8n if available ──
+    if(d.monthlyRent && d.monthlyRent > 0){
+      setf('monthly_rent', d.monthlyRent);
+    }
+
     if(d.offerToSeller) document.getElementById('offer').value = d.offerToSeller;
 
-    // Closing & carrying
     if(d.closingCosts && d.compsArv){
-      const ccPct = Math.round((d.closingCosts / d.compsArv) * 100);
-      setf('cc_pct', ccPct);
+      setf('cc_pct', Math.round((d.closingCosts / d.compsArv) * 100));
     }
     if(d.carryingCosts && d.compsArv){
-      const carryPct = Math.round((d.carryingCosts / d.compsArv) * 100);
-      setf('carry_pct', carryPct);
+      setf('carry_pct', Math.round((d.carryingCosts / d.compsArv) * 100));
+    }
+
+    // ── NEW: render negotiation ladder if returned ──
+    if(d.negotiationLadder){
+      const nl = d.negotiationLadder;
+      const card = document.getElementById('ladder_card');
+      const body = document.getElementById('ladder_body');
+      body.innerHTML = `
+        <div class="lrow anchor"><span class="ll">Opening anchor</span><span class="lv">$${fmt(nl.anchor)}</span></div>
+        <div class="lrow"><span class="ll">Counter 1</span><span class="lv">$${fmt(nl.counter1)}</span></div>
+        <div class="lrow"><span class="ll">Counter 2</span><span class="lv">$${fmt(nl.counter2)}</span></div>
+        <div class="lrow walkaway"><span class="ll">Walk-away (max)</span><span class="lv">$${fmt(nl.walkAway)}</span></div>
+      `;
+      card.style.display = 'block';
     }
 
     recalc();
 
     const floodNote = d.floodRisk === 'High' ? ' ⚠ Flood zone — penalty applied.' : '';
     const confNote = d.confidence ? ' Comps confidence: ' + d.confidence + '.' : '';
-    setStatus((d.aiNotes || 'Property data loaded.') + floodNote + confNote);
+    const rentNote = d.monthlyRent ? ' Rent: $'+fmt(d.monthlyRent)+'/mo loaded.' : '';
+    setStatus((d.aiNotes || 'Property data loaded.') + floodNote + confNote + rentNote);
 
   } catch(e){
     setStatus('Could not reach property lookup — check your n8n workflow is published. (' + e.message + ')');
@@ -800,7 +929,6 @@ async function runLookup(){
   btn.disabled=false; btn.textContent='Analyze Property ↗';
 }
 
-// ── Helpers ─────────────────────────────────────────────
 function fval(id){ return parseFloat(document.getElementById(id)?.value)||0; }
 function setf(id,v){ const el=document.getElementById(id); if(el) el.value=v!==undefined&&v!==''?v:''; }
 function fmt(n){ return isNaN(n)?'':Math.round(n).toLocaleString(); }
